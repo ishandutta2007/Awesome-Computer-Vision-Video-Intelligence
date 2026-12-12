@@ -42,59 +42,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Image and Video Intelligence](https://palantir.com)**  
-
-  Mission-critical full-motion video (FMV) and satellite imagery intelligence suite integrating real-time computer vision models, automated object tracking, and ontology-backed situational awareness.
-
-
-
-- **[Twelve Labs](https://twelvelabs.io)**  
-
-  Multimodal video understanding API powered by foundation models (`Marengo` & `Pegasus`) for semantic video search, automated chaptering, and video-to-text summarization.
-
-
-
-- **[Roboflow](https://roboflow.com)**  
-
-  End-to-end computer vision developer platform combining automated image/video labeling, dataset augmentation, cloud model training, and edge inference deployment.
-
-
-
-- **[Scale AI (Nucleus & Donovan)](https://scale.com)**  
-
-  Enterprise AI data and visual intelligence platform providing high-precision video annotation, dataset curation, and defense/enterprise multimodal model evaluation.
-
-
-
-- **[Clarifai](https://clarifai.com)**  
-
-  Full-stack enterprise computer vision and multimodal AI orchestration platform offering pre-trained detection models, visual search, and workflow pipelines.
-
-
-
-- **[Hive (Hive Moderation & Vision)](https://thehive.ai)**  
-
-  High-throughput cloud vision API for real-time image/video content moderation, AI-generated media detection, logo/brand recognition, and contextual video indexing.
-
-
-
-- **[Sightengine](https://sightengine.com)**  
-
-  Real-time automated image and video moderation API detecting NSFW content, violence, deepfakes, weapons, and brand safety risks across live streams.
-
-
-
-- **[BriefCam](https://briefcam.com)**  
-
-  Enterprise video content analytics platform featuring patented VIDEO SYNOPSIS® technology for rapid forensic video review, multi-camera tracking, and operational intelligence.
-
-
-
-- **[Verkada](https://verkada.com)**  
-
-  Cloud-managed physical security and AI video intelligence platform delivering edge-processed people/vehicle analytics, license plate recognition, and natural-language footage search.
+| Platform | Description | Pricing | Free Tier Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palantir Image and Video Intelligence](https://palantir.com)** | Mission-critical full-motion video (FMV) and satellite imagery intelligence suite integrating real-time computer vision models, automated object tracking, and ontology-backed situational awareness. | Enterprise contracts (G-Cloud pilots from ~$100K+; full deals multi-million $/year) | **Free Developer Tier** (`build.palantir.com`): 1 workspace with capped user seats, dataset sizes & object types (no time limit) | **~$400B+** Market Cap (NYSE: PLTR) |
+| **[Scale AI (Nucleus & Donovan)](https://scale.com)** | Enterprise AI data and visual intelligence platform providing high-precision video annotation, dataset curation, and defense/enterprise multimodal model evaluation. | Starts at ~$1,500/mo (Nucleus) or ~$93K/yr avg commercial contract ($0.05/unit light self-serve) | **Free Developer Sandbox** (`api.scale.com`): ~1,000 free labeling units (or ~200 rapid units/mo) for testing | **$29B** Valuation (~$1B–$1.5B ARR) |
+| **[BriefCam](https://briefcam.com)** | Enterprise video content analytics platform featuring patented VIDEO SYNOPSIS® technology for rapid forensic video review, multi-camera tracking, and operational intelligence. | Starts at ~$10,000–$25,000+ (base localized camera-tier packages via resellers) | **30-day PoC / Pilot Demo** via authorized partner (no self-serve free tier) | **~$26B–$27B** Market Cap (Parent: Canon Inc., ~$30.9B FY25 revenue; acquired for $90M) |
+| **[Verkada](https://verkada.com)** | Cloud-managed physical security and AI video intelligence platform delivering edge-processed people/vehicle analytics, license plate recognition, and natural-language footage search. | Starts at $249/device/year (cloud license) + $699+ one-time camera hardware | **30-day Free Trial**: 1 sample camera + cloud Command platform access for qualified businesses | **$5.8B** Valuation (>$1B ARR) |
+| **[Hive (Hive Moderation & Vision)](https://thehive.ai)** | High-throughput cloud vision API for real-time image/video content moderation, AI-generated media detection, logo/brand recognition, and contextual video indexing. | Starts at $6.00 per 1,000 requests/frames (AI Image/Video Detection) | **Free V3 API Tier**: 100 requests/day + $50 free credits on pay-as-you-go signup | **$2B** Valuation |
+| **[Roboflow](https://roboflow.com)** | End-to-end computer vision developer platform combining automated image/video labeling, dataset augmentation, cloud model training, and edge inference deployment. | Starts at $39/month (credit packs) | **Free Forever**: 10 credits/month (~80,000 serverless inferences or ~30 cloud training jobs), private projects, unlimited seats | **$677M** Valuation |
+| **[Clarifai](https://clarifai.com)** | Full-stack enterprise computer vision and multimodal AI orchestration platform offering pre-trained detection models, visual search, and workflow pipelines. | Starts at $30/month (Essential plan) | **Free Forever (Community)**: 1,000 inputs, 1,000 operations/month, 1 active application | **~$426M** Valuation (acquired/licensed by Nebius in May 2026) |
+| **[Twelve Labs](https://twelvelabs.io)** | Multimodal video understanding API powered by foundation models (`Marengo` & `Pegasus`) for semantic video search, automated chaptering, and video-to-text summarization. | Starts at $29/month (Plus plan) | **Free Forever**: ~3 GB processed video storage + daily/minute API rate limits | **~$300M+** Valuation (Series A $300M; raised $100M Series B) |
+| **[Sightengine](https://sightengine.com)** | Real-time automated image and video moderation API detecting NSFW content, violence, deepfakes, weapons, and brand safety risks across live streams. | Starts at $29/month (Starter: 10,000 ops/mo; $0.002/extra op) | **Free Forever**: 2,000 operations/month (max 500/day, 1 req/sec; image/text only, no video) | **Bootstrapped** (Private SMB, undisclosed revenue) |
 
 
 
