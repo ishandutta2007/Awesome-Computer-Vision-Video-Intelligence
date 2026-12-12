@@ -1,46 +1,45 @@
-# Awesome-Computer-Vision-Video-Intelligence
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Computer Vision and Video Intelligence Banner" width="100%" />
+</p>
 
-## Top Computer Vision & Video Intelligence Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Computer-Vision-Video-Intelligence/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Computer-Vision-Video-Intelligence?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Computer-Vision-Video-Intelligence/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Computer-Vision-Video-Intelligence?style=flat-square&color=blue" alt="GitHub Forks" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Computer-Vision-Video-Intelligence/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Computer-Vision-Video-Intelligence?style=flat-square&color=green" alt="Last Commit" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 👁️ Awesome Computer Vision & Video Intelligence
 
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Real-Time Object Detection, Multimodal Video Search, Multi-Object Tracking, Vision-Language Models & Edge Video Analytics*  
+> **The definitive curated directory of SaaS platforms and open-source GitHub projects for Computer Vision, Real-Time Object Detection, Multimodal Video Search, Multi-Object Tracking, Vision-Language Models (VLMs), and Edge Video Analytics.**
 
 **Last updated: December 2026**
 
+This repository tracks the leading **commercial SaaS platforms** and **open-source computer vision & video intelligence projects** used by AI engineers, robotics teams, defense builders, and enterprise platform architects. Whether you are building real-time object detection pipelines, natural-language semantic video search over petabytes of footage, automated dataset annotation workflows, content moderation APIs, or edge-AI video analytics on Jetson/GPU clusters, this list helps you evaluate both hosted and self-hosted options.
 
+---
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Computer Vision & Video Intelligence**. These tools detect and track objects across live video streams, enable natural-language semantic search over petabytes of video archives, automate visual annotation and dataset curation, moderate unsafe visual content, and deploy high-throughput vision pipelines on edge GPUs and cloud clusters.
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+---
 
-**Examples** include Palantir Image and Video Intelligence, Twelve Labs, Roboflow, Clarifai, Hive, Sightengine, BriefCam, Verkada, and Scale AI (the category leaders). 
+## 📊 Sector Overview & Market Dynamics
 
+The global **Computer Vision market** is estimated at **$24.1B–$28.2B in 2026** (up from ~$20.8B–$23.6B in 2025, ~19–20% CAGR), while the dedicated **Video Analytics** segment is valued at **$13.4B–$14.9B in 2026** (~21–22% CAGR). Overall, the sector is **moderately fragmented** at the software and application layer—driven by hundreds of specialized AI startups, verticalized analytics vendors, and widespread open-source adoption—while remaining **concentrated** at the foundational silicon/edge-hardware layer (NVIDIA, Qualcomm, Ambarella) and legacy enterprise VMS infrastructure.
 
+---
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for real-time object detection & segmentation (`YOLO`, `RF-DETR`, `SAM 2`), Vision-Language & multimodal video understanding (`Qwen2.5-VL`, `InternVL`, `LLaVA-NeXT`), self-hosted NVR & edge video analytics (`Frigate`, `NVIDIA DeepStream`, `Supervision`), and dataset annotation (`CVAT`, `Label Studio`) — ideal for CV engineers, robotics/defense builders, and AI platform teams creating sovereign visual intelligence systems.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -54,162 +53,119 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Twelve Labs](https://twelvelabs.io)** | Multimodal video understanding API powered by foundation models (`Marengo` & `Pegasus`) for semantic video search, automated chaptering, and video-to-text summarization. | Starts at $29/month (Plus plan) | **Free Forever**: ~3 GB processed video storage + daily/minute API rate limits | **~$300M+** Valuation (Series A $300M; raised $100M Series B) |
 | **[Sightengine](https://sightengine.com)** | Real-time automated image and video moderation API detecting NSFW content, violence, deepfakes, weapons, and brand safety risks across live streams. | Starts at $29/month (Starter: 10,000 ops/mo; $0.002/extra op) | **Free Forever**: 2,000 operations/month (max 500/day, 1 req/sec; image/text only, no video) | **Bootstrapped** (Private SMB, undisclosed revenue) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted descending by GitHub stars. Click any star badge to view the repository's stargazers.
 
+- **[Ollama](https://github.com/ollama/ollama)** [![GitHub stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
+  Local, high-throughput model runner for serving open-weight Vision-Language Models (`Qwen2.5-VL`, `LLaVA`) over video frames and images on edge or workstation GPUs.
 
+- **[vLLM](https://github.com/vllm-project/vllm)** [![GitHub stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers)  
+  High-throughput, memory-efficient inference and serving engine for multimodal LLMs and Vision-Language Models in production video understanding pipelines.
 
-- **[Ultralytics YOLO (YOLOv8 / YOLO11)](https://github.com)**  
+- **[PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)** [![GitHub stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=social&color=white)](https://github.com/PaddlePaddle/PaddleOCR/stargazers)  
+  Ultra-lightweight multilingual OCR and scene text extraction toolkit widely used for license plate, container ID, and live broadcast text indexing.
 
-  Industry-standard real-time object detection, instance segmentation, pose estimation, and oriented bounding box (OBB) framework engineered for low-latency video streams.
-
-
-
-- **[Segment Anything 2 (SAM 2 — Meta)](https://github.com)**  
-
-  Foundation model for promptable visual segmentation in both images and videos, enabling real-time zero-shot object tracking and mask propagation across frames.
-
-
-
-- **[Supervision (Roboflow)](https://github.com)**  
-
-  Essential open-source Python toolkit providing reusable computer vision utilities—polygon zone counting, ByteTrack integration, bounding-box annotators, and video frame pipelines.
-
-
-
-- **[OpenCV](https://github.com)**  
-
+- **[OpenCV](https://github.com/opencv/opencv)** [![GitHub stars](https://img.shields.io/github/stars/opencv/opencv?style=social&color=white)](https://github.com/opencv/opencv/stargazers)  
   The foundational cross-platform computer vision and image processing library offering thousands of optimized C++/Python algorithms for video capture, optical flow, and camera calibration.
 
+- **[Ultralytics YOLO (YOLOv8 / YOLO11)](https://github.com/ultralytics/ultralytics)** [![GitHub stars](https://img.shields.io/github/stars/ultralytics/ultralytics?style=social&color=white)](https://github.com/ultralytics/ultralytics/stargazers)  
+  Industry-standard real-time object detection, instance segmentation, pose estimation, and oriented bounding box (OBB) framework engineered for low-latency video streams.
 
+- **[Supervision (Roboflow)](https://github.com/roboflow/supervision)** [![GitHub stars](https://img.shields.io/github/stars/roboflow/supervision?style=social&color=white)](https://github.com/roboflow/supervision/stargazers)  
+  Essential open-source Python toolkit providing reusable computer vision utilities—polygon zone counting, ByteTrack integration, bounding-box annotators, and video frame pipelines.
 
-- **[Frigate NVR](https://github.com)**  
-
+- **[Frigate NVR](https://github.com/blakeblackshear/frigate)** [![GitHub stars](https://img.shields.io/github/stars/blakeblackshear/frigate?style=social&color=white)](https://github.com/blakeblackshear/frigate/stargazers)  
   Complete open-source Network Video Recorder built around real-time local AI object detection (Coral TPU, OpenVINO, TensorRT) for multi-camera security and event automation.
 
-
-
-- **[RF-DETR (Roboflow)](https://github.com)**  
-
-  Real-time, Apache 2.0-licensed Detection Transformer architecture achieving state-of-the-art accuracy and latency on edge and cloud video benchmarks.
-
-
-
-- **[Qwen2.5-VL](https://github.com)** & **[InternVL](https://github.com)**  
-
-  Leading open-weight Vision-Language Models capable of long-video comprehension, temporal event localization, OCR, and fine-grained visual question answering.
-
-
-
-- **[CVAT (Computer Vision Annotation Tool)](https://github.com)**  
-
-  Interactive web-based video and image annotation platform supporting interpolation across video keyframes, semi-automated SAM segmentation, and team labeling workflows.
-
-
-
-- **[Label Studio](https://github.com)**  
-
-  Multi-modal open-source data labeling workspace supporting video timeline object tracking, bounding boxes, polygons, and ML-assisted pre-labeling.
-
-
-
-- **[ByteTrack](https://github.com)** & **[BoxMOT](https://github.com)**  
-
-  High-performance multi-object tracking (MOT) libraries associating every detection box across consecutive video frames even under heavy occlusion.
-
-
-
-- **[GroundingDINO](https://github.com)**  
-
-  Open-set object detector marrying Transformer architectures with grounded pre-training to detect arbitrary objects in video frames using natural-language text prompts.
-
-
-
-- **[VGGT / DINOv2 (Meta Research)](https://github.com)**  
-
-  Self-supervised vision foundation models extracting universal visual features for zero-shot video retrieval, frame similarity search, and 3D scene understanding.
-
-
-
-- **[FiftyOne (Voxel51)](https://github.com)**  
-
-  Open-source dataset curation and model analysis tool for visualizing video embeddings, diagnosing false positives, and mining edge-case frames.
-
-
-
-- **[InsightFace](https://github.com)**  
-
-  Comprehensive 2D and 3D deep face analysis library supporting high-accuracy face detection, recognition, and alignment in video streams.
-
-
-
-- **[PaddleOCR](https://github.com)**  
-
-  Ultra-lightweight multilingual OCR and document/scene text extraction toolkit widely used for license plate, container ID, and live broadcast text indexing.
-
-
-
-- **[NVIDIA DeepStream Reference Apps](https://github.com)**  
-
-  Hardware-accelerated GStreamer SDK examples for building multi-stream, TensorRT-optimized edge video analytics pipelines on Jetson and data-center GPUs.
-
-
-
-- **[Kornia](https://github.com)**  
-
-  Differentiable computer vision library for PyTorch enabling GPU-accelerated geometric image transformations, video augmentation, and spatial AI pipelines.
-
-
-
-- **[SAHI (Slicing Aided Hyper Inference)](https://github.com)**  
-
-  Lightweight vision library dramatically improving small-object detection accuracy in high-resolution aerial, drone, and wide-angle surveillance video feeds.
-
-
-
-- **[DeepFace](https://github.com)** & **[MediaPipe (Google)](https://github.com)**  
-
+- **[MediaPipe (Google)](https://github.com/google-ai-edge/mediapipe)** [![GitHub stars](https://img.shields.io/github/stars/google-ai-edge/mediapipe?style=social&color=white)](https://github.com/google-ai-edge/mediapipe/stargazers)  
   Cross-platform real-time perception pipelines for hand/body pose landmarks, facial mesh tracking, and on-device mobile/web video intelligence.
 
+- **[InsightFace](https://github.com/deepinsight/insightface)** [![GitHub stars](https://img.shields.io/github/stars/deepinsight/insightface?style=social&color=white)](https://github.com/deepinsight/insightface/stargazers)  
+  Comprehensive 2D and 3D deep face analysis library supporting high-accuracy face detection, recognition, and alignment in video streams.
 
+- **[Label Studio](https://github.com/HumanSignal/label-studio)** [![GitHub stars](https://img.shields.io/github/stars/HumanSignal/label-studio?style=social&color=white)](https://github.com/HumanSignal/label-studio/stargazers)  
+  Multi-modal open-source data labeling workspace supporting video timeline object tracking, bounding boxes, polygons, and ML-assisted pre-labeling.
 
-### Additional Strong Open-Source Options
+- **[DeepFace](https://github.com/serengil/deepface)** [![GitHub stars](https://img.shields.io/github/stars/serengil/deepface?style=social&color=white)](https://github.com/serengil/deepface/stargazers)  
+  Lightweight Python face recognition and facial attribute analysis framework wrapping state-of-the-art models (ArcFace, Facenet, VGG-Face) for video and image pipelines.
 
+- **[Segment Anything 2 (SAM 2 — Meta)](https://github.com/facebookresearch/sam2)** [![GitHub stars](https://img.shields.io/github/stars/facebookresearch/sam2?style=social&color=white)](https://github.com/facebookresearch/sam2/stargazers)  
+  Foundation model for promptable visual segmentation in both images and videos, enabling real-time zero-shot object tracking and mask propagation across frames.
 
+- **[Qwen2.5-VL](https://github.com/QwenLM/Qwen2.5-VL)** [![GitHub stars](https://img.shields.io/github/stars/QwenLM/Qwen2.5-VL?style=social&color=white)](https://github.com/QwenLM/Qwen2.5-VL/stargazers)  
+  Leading open-weight Vision-Language Model capable of long-video comprehension, temporal event localization, OCR, and fine-grained visual question answering.
 
-- **[FFmpeg](https://github.com)** and **[Decord](https://github.com)** for hardware-accelerated video decoding, keyframe extraction, and fast ML tensor loading.
+- **[CVAT (Computer Vision Annotation Tool)](https://github.com/cvat-ai/cvat)** [![GitHub stars](https://img.shields.io/github/stars/cvat-ai/cvat?style=social&color=white)](https://github.com/cvat-ai/cvat/stargazers)  
+  Interactive web-based video and image annotation platform supporting interpolation across video keyframes, semi-automated SAM segmentation, and team labeling workflows.
 
-- **[vLLM](https://github.com)** and **[Ollama](https://github.com)** for high-throughput serving of open-weight Vision-Language Models (`Qwen2.5-VL`, `LLaVA`) over video frames.
+- **[DINOv2 (Meta Research)](https://github.com/facebookresearch/dinov2)** [![GitHub stars](https://img.shields.io/github/stars/facebookresearch/dinov2?style=social&color=white)](https://github.com/facebookresearch/dinov2/stargazers)  
+  Self-supervised vision foundation model extracting universal visual features for zero-shot video retrieval, frame similarity search, and 3D scene understanding.
 
-- **[Qdrant](https://github.com)** and **[Milvus](https://github.com)** for indexing CLIP/SigLIP frame embeddings to build Twelve Labs-style semantic video search.
+- **[Kornia](https://github.com/kornia/kornia)** [![GitHub stars](https://img.shields.io/github/stars/kornia/kornia?style=social&color=white)](https://github.com/kornia/kornia/stargazers)  
+  Differentiable computer vision library for PyTorch enabling GPU-accelerated geometric image transformations, video augmentation, and spatial AI pipelines.
 
-- **[Triton Inference Server](https://github.com)** for multi-model GPU batching and concurrent video stream inference in production.
+- **[FiftyOne (Voxel51)](https://github.com/voxel51/fiftyone)** [![GitHub stars](https://img.shields.io/github/stars/voxel51/fiftyone?style=social&color=white)](https://github.com/voxel51/fiftyone/stargazers)  
+  Open-source dataset curation and model analysis tool for visualizing video embeddings, diagnosing false positives, and mining edge-case frames.
 
-- Many community **CLIP / SigLIP + Whisper** pipelines combining visual frame embeddings with audio transcripts for multimodal video RAG.
+- **[GroundingDINO](https://github.com/IDEA-Research/GroundingDINO)** [![GitHub stars](https://img.shields.io/github/stars/IDEA-Research/GroundingDINO?style=social&color=white)](https://github.com/IDEA-Research/GroundingDINO/stargazers)  
+  Open-set object detector marrying Transformer architectures with grounded pre-training to detect arbitrary objects in video frames using natural-language text prompts.
 
+- **[RF-DETR (Roboflow)](https://github.com/roboflow/rf-detr)** [![GitHub stars](https://img.shields.io/github/stars/roboflow/rf-detr?style=social&color=white)](https://github.com/roboflow/rf-detr/stargazers)  
+  Real-time, Apache 2.0-licensed Detection Transformer architecture achieving state-of-the-art accuracy and latency on edge and cloud video benchmarks.
 
+- **[InternVL](https://github.com/OpenGVLab/InternVL)** [![GitHub stars](https://img.shields.io/github/stars/OpenGVLab/InternVL?style=social&color=white)](https://github.com/OpenGVLab/InternVL/stargazers)  
+  Open-source multimodal Vision-Language Model suite excelling at multi-frame video reasoning, document/chart OCR, and high-resolution visual understanding.
 
-**Frameworks for building custom systems**: Combine **RF-DETR / YOLO + Supervision** (real-time detection & tracking), **Qwen2.5-VL** (semantic video understanding), **SigLIP + Qdrant** (natural-language video search), and **Frigate / DeepStream** (multi-stream ingestion) for a complete, sovereign Video Intelligence platform.
+- **[BoxMOT](https://github.com/mikel-brostrom/boxmot)** [![GitHub stars](https://img.shields.io/github/stars/mikel-brostrom/boxmot?style=social&color=white)](https://github.com/mikel-brostrom/boxmot/stargazers)  
+  Pluggable, high-performance multi-object tracking (MOT) library supporting BoT-SORT, StrongSORT, OC-SORT, and DeepOCSORT across real-time video streams.
 
+- **[ByteTrack](https://github.com/ifzhang/ByteTrack)** [![GitHub stars](https://img.shields.io/github/stars/ifzhang/ByteTrack?style=social&color=white)](https://github.com/ifzhang/ByteTrack/stargazers)  
+  Fast and accurate multi-object tracking (MOT) algorithm associating every detection box across consecutive video frames even under heavy occlusion.
 
+- **[SAHI (Slicing Aided Hyper Inference)](https://github.com/obss/sahi)** [![GitHub stars](https://img.shields.io/github/stars/obss/sahi?style=social&color=white)](https://github.com/obss/sahi/stargazers)  
+  Lightweight vision library dramatically improving small-object detection accuracy in high-resolution aerial, drone, and wide-angle surveillance video feeds.
 
-## How to Contribute
+- **[NVIDIA DeepStream Reference Apps](https://github.com/NVIDIA-AI-IOT/deepstream_reference_apps)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA-AI-IOT/deepstream_reference_apps?style=social&color=white)](https://github.com/NVIDIA-AI-IOT/deepstream_reference_apps/stargazers)  
+  Hardware-accelerated GStreamer SDK examples for building multi-stream, TensorRT-optimized edge video analytics pipelines on Jetson and data-center GPUs.
 
+### 🧩 Additional Ecosystem Building Blocks
 
+- **Video Decoding & Tensor Loading**: `FFmpeg` and `Decord` for hardware-accelerated video decoding, keyframe extraction, and fast ML tensor loading.
+- **Vector Search for Video RAG**: `Qdrant` and `Milvus` for indexing CLIP/SigLIP frame embeddings to build Twelve Labs-style semantic video search.
+- **Production Serving**: `Triton Inference Server` for multi-model GPU batching and concurrent video stream inference in production.
+- **Reference Stack**: Combine **RF-DETR / YOLO + Supervision** (real-time detection & tracking), **Qwen2.5-VL** (semantic video understanding), **SigLIP + Qdrant** (natural-language video search), and **Frigate / DeepStream** (multi-stream ingestion) for a complete, sovereign Video Intelligence platform.
+
+---
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit a Pull Request with a short explanation.
 
-4. Submit PR with a short explanation.
+---
 
+## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Computer-Vision-Video-Intelligence&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Computer-Vision-Video-Intelligence&type=date&legend=top-left)
 
-Star the repo if you find it useful!
+---
 
+## 💖 Support
 
+Thank you for exploring **Awesome Computer Vision & Video Intelligence**! If you found this curated list helpful:
 
-## Disclaimer
+- ⭐ **Star** this repository to help others discover it.
+- 🍴 **Fork** it to customize or contribute new tools.
+- 📢 **Share** it with your team and the broader AI/CV community.
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing curation and maintenance!
+
+---
+
+## ⚠️ Disclaimer
+
+All information is provided for educational and discovery purposes. Pricing, free tier limits, valuations, and star counts are subject to change—always verify directly with the respective vendor or repository.
